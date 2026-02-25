@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Health Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOGIN -->
+    <div id="loginContainer">
+        <h1>Login</h1>
+        <input type="email" id="emailInput" placeholder="Enter your email">
+        <input type="password" id="passwordInput" placeholder="Enter password">
+        <button id="loginBtn">Login</button>
+        <p id="loginError" class="hidden">Email or password is incorrect!</p>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div id="dashboard" class="hidden">
+        <div class="container">
+
+            <h1 class="title">Health Monitor Dashboard</h1>
+
+            <!-- اختيار المستخدم -->
+            <div class="user-select">
+                <label for="userSelect">User wearing the watch:</label>
+                <select id="userSelect">
+                    <option value="0">Yousef</option>
+                    <option value="1">Huda</option>
+                    <option value="2">Marwan</option>
+                    <option value="3">Zein</option>
+                    <option value="4">Sara</option>
+                </select>
+            </div>
+
+            <!-- زرار الكونكت -->
+            <button id="connectBtn" class="connect-btn">
+                🔵 Connect Smart Watch
+            </button>
+
+            <div id="status" class="status hidden">
+                🟢 Live Monitoring Active
+            </div>
+
+            <!-- Cards -->
+            <div class="cards">
+
+                <div class="card">
+                    <h2>❤️ Heart Rate</h2>
+                    <p id="heart">-- bpm</p>
+                    <canvas id="heartChart"></canvas>
+                </div>
+
+                <div class="card">
+                    <h2>🩸 Oxygen</h2>
+                    <p id="oxygen">-- %</p>
+                    <canvas id="oxygenChart"></canvas>
+                </div>
+
+                <div class="card">
+                    <h2>💉 Blood Pressure</h2>
+                    <p id="bpName">User Name</p>
+                    <p id="pressure">-- / --</p>
+                    <canvas id="pressureChart"></canvas>
+                </div>
+
+            </div>
+
+            <!-- Sidebar السجل -->
+            <div class="sidebar">
+                <h3>Records</h3>
+                <ul>
+                    <li><button class="record-btn" data-period="daily">Daily</button></li>
+                    <li><button class="record-btn" data-period="weekly">Weekly</button></li>
+                    <li><button class="record-btn" data-period="monthly">Monthly</button></li>
+                </ul>
+
+                <div id="recordDisplay">
+                    <p>Select a record to view averages</p>
+                </div>
+
+                <button id="exportBtn" class="record-btn" style="margin-top:15px;">Export CSV</button>
+            </div>
+
+            <p id="madeBy" class="madeby">Made by Yousef</p>
+        </div>
+    </div>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0a0f1f; 
+    color: #e2e8f0;
+}
+
+/* Login */
+#loginContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+#loginContainer input {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 250px;
+    background-color: #1e293b;
+    color: #e2e8f0;
+}
+
+#loginContainer button {
+    padding: 12px 25px;
+    border-radius: 10px;
+    border: none;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+#loginContainer button:hover {
+    background-color: #1e40af;
+}
+
+.hidden {
+    display: none;
+}
+
+#loginError {
+    color: #f87171;
+}
+
+/* DASHBOARD */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    font-size: 32px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.user-select {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.user-select select {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: #1e293b;
+    color: #e2e8f0;
+}
+
+.connect-btn {
+    padding: 15px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.connect-btn:hover {
+    background-color: #1e40af;
+}
+
+.status {
+    text-align: center;
+    margin: 10px 0 20px 0;
+    font-weight: bold;
+    color: #22c55e;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.card {
+    background-color: #1e293b;
+    padding: 30px;
+    border-radius: 20px;
+    width: 220px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.7);
+}
+
+.card canvas {
+    margin-top: 15px;
+    width: 100% !important;
+    height: 120px !important;
+}
+
+#bpName {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #1e293b;
+    border-radius: 15px;
+    padding: 25px;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 12px;
+}
+
+.record-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.record-btn:hover {
+    background-color: #1e40af;
+}
+
+#recordDisplay {
+    margin-top: 25px;
+    padding: 12px;
+    background-color: #0f172a;
+    border-radius: 12px;
+    min-height: 70px;
+    text-align: center;
+    color: #cbd5e1;
+}
+
+.madeby {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    color: rgba(255,255,255,0.2);
+    font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .cards {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .connect-btn, .user-select select {
+        width: 90%;
+    }
+}
